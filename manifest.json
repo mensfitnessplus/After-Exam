@@ -1,0 +1,22 @@
+{
+  "name": "After Exams",
+  "short_name": "After Exams",
+  "description": "Capture your ideas now and build them after exams. Save now, build later.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F0E8",
+  "theme_color": "#7C5C3E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
